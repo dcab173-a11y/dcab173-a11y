@@ -19,7 +19,15 @@ I develop practical software solutions that help businesses reduce manual work, 
 | Inventory & sales management | Excel/VBA tools for inventory tracking, sales records, physical inventory counts and data validation. |
 | Automated diploma generation | Python-based document generation from structured data, with configurable layouts and personalized output. |
 
-These are descriptions of real project experience. Client source code and confidential data are not published. Standalone public demos will use synthetic data.
+### Public portfolio demos
+
+These standalone demonstrations use fully fictional datasets and original implementations, not client source code. Each repository contains the application, run instructions, technical documentation and automated tests.
+
+| Demo repository | What you can try | Stack |
+| --- | --- | --- |
+| [Treasury reconciliation](https://github.com/dcab173-a11y/treasury-reconciliation-demo) | Automatic and manual matching, exception review, variance tracking and CSV reporting | JavaScript, HTML, CSS |
+| [Inventory and sales](https://github.com/dcab173-a11y/inventory-sales-demo) | Multi-item sales, stock validation, receiving, physical counts and audit trail | JavaScript, HTML, CSS |
+| [Diploma generator](https://github.com/dcab173-a11y/diploma-generator-demo) | Bulk CSV input, configurable name layouts, interactive preview and print-to-PDF | Python, JavaScript, HTML, CSS |
 
 ### Technical skills
 
